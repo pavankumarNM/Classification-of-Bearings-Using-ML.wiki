@@ -8,18 +8,23 @@ DESIGN AND DEVELOPMENT OF A VISION BASED INSPECTION SYSTEM BASED ON DEEP LEARNIN
 ## LITERATURE SURVEY
 A literature Survey is a comprehensive summary of previously published research on a specific topic. It plays an important role in understanding and working on the topic by gathering additional information as possible. It also helps us to think outside of the box and build solutions that are not very generic. A good literature Survey can guarantee a proper research question is raised and tests whether the most appropriate framework is chosen or not.
 
-### 2.1 Relevant Technologies –Techniques and sensor technology used
+##  2.1 Relevant Technologies –Techniques and sensor technology used
 
-### 2.1.1 Modeling: The initial stage of the prototype building involves modeling using toolchains like MATLAB and Solidworks, where we can build, integrate and simulate various parts and assemblies of our prototype. This phase helps analyze the model's behavior in a real-world environment, optimizing and customizing the model concerning various aspects.
+###  2.1.1 Modeling: 
+The initial stage of the prototype building involves modeling using toolchains like MATLAB and Solidworks, where we can build, integrate and simulate various parts and assemblies of our prototype. This phase helps analyze the model's behavior in a real-world environment, optimizing and customizing the model concerning various aspects.
 
-2.1.2 Hardware and software requirements: Hardware components include a microcontroller or microprocessor to control the entire mechanism, standard connectors that help in the flow of control, sensors to extract data, a suitable prototype body, a locomotive mechanism, etc. Software toolchains like MATLAB, Solidworks, Proteus, and Gazebo are required to implement various concepts like Image Processing, Bioinformatics, Signal Processing, Fuzzy Logic, Neural Networks, Statistics, and Machine Learning to achieve the required conditions of the client. 6
+### 2.1.2 Hardware and software requirements:
+ Hardware components include a microcontroller or microprocessor to control the entire mechanism, standard connectors that help in the flow of control, sensors to extract data, a suitable prototype body, a locomotive mechanism, etc. Software toolchains like MATLAB, Solidworks, Proteus, and Gazebo are required to implement various concepts like Image Processing, Bioinformatics, Signal Processing, Fuzzy Logic, Neural Networks, Statistics, and Machine Learning to achieve the required conditions of the client. 6
 
-### 2.1.3 Neural Network: Neural Networks are efficient in building pre-trained models and optimized algorithms to design and implement  both shallow and deep neural networks. With the help of Neural Networks it is possible for classification, clustering, dimensionality reduction, regression, time-series forecasting, and dynamic system modeling with control. Deep learning networks involve convolutional neural networks (ConvNets, CNNs), directed acyclic graph (DAG) network topologies, and encoders for image classification, clustering, and feature learning.. It is possible to visualize intermediate layers and activations, change network architecture, and continuously monitor training progress. 
+ ### 2.1.3 Neural Network: 
+Neural Networks are efficient in building pre-trained models and optimized algorithms to design and implement  both shallow and deep neural networks. With the help of Neural Networks it is possible for classification, clustering, dimensionality reduction, regression, time-series forecasting, and dynamic system modeling with control. Deep learning networks involve convolutional neural networks (ConvNets, CNNs), directed acyclic graph (DAG) network topologies, and encoders for image classification, clustering, and feature learning.. It is possible to visualize intermediate layers and activations, change network architecture, and continuously monitor training progress. 
 
-### 2.1.4 Image processing: Image processing helps build an efficient machine-learning model, making our prototype efficient and intelligent. Using computer vision Technology, we can use ‘RGB’ color coding to classify the images. 
+ ### 2.1.4 Image processing:
+ Image processing helps build an efficient machine-learning model, making our prototype efficient and intelligent. Using computer vision Technology, we can use ‘RGB’ color coding to classify the images. 
 
 
-### 2.1.5 Machine Learning: Machine learning concepts include techniques like reinforcement learning that help our solution to be able to make decisions and perform actions in the absence of human interference based on past rewards. We can optimize the performance using different algorithms
+ ### 2.1.5 Machine Learning: 
+Machine learning concepts include techniques like reinforcement learning that help our solution to be able to make decisions and perform actions in the absence of human interference based on past rewards. We can optimize the performance using different algorithms
 
 Architectural layout
 ![image](https://user-images.githubusercontent.com/54441613/209541003-1bf3182d-3e2e-412c-b177-dd8318c35c00.png)
