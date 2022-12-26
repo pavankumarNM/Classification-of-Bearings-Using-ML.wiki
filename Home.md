@@ -26,14 +26,14 @@ Neural Networks are efficient in building pre-trained models and optimized algor
  ### 2.1.5 Machine Learning: 
 Machine learning concepts include techniques like reinforcement learning that help our solution to be able to make decisions and perform actions in the absence of human interference based on past rewards. We can optimize the performance using different algorithms
 
-Architectural layout
+## Architectural layout
 ![image](https://user-images.githubusercontent.com/54441613/209541003-1bf3182d-3e2e-412c-b177-dd8318c35c00.png)
 
-Flow chart 
+## Flow chart 
 ![image](https://user-images.githubusercontent.com/54441613/209541049-6d66e64c-31cd-4ecb-8b1e-d27ec07c7bdc.png)
  
 
-Block Diagram
+## Block Diagram
 ![image](https://user-images.githubusercontent.com/54441613/209541086-2d357681-1fac-4668-b6ea-b577b0045293.png)
 
 
@@ -42,35 +42,35 @@ Block Diagram
 
 The following steps are taken to build the model
 
-1.Start
+### 1.Start
 
 
-2.  Importing Libraries: 
+### 2.  Importing Libraries: 
 tensorflow and opencv , these libraries have inbuilt functions and are built under   machine learning framework. 
 
 
 
-3.  Preparing dataset:
+### 3.  Preparing dataset:
 The dataset is taken from kaggle.com and it contains 9000 images of which 7000 are used for training and    2000 are used for testing. The size of a image is 300*300 pixels.
 
 
 
-4.  Building of the model: 
+### 4.  Building of the model: 
 Convolutional neural network is used to train the model , the training has many neurons that are connected to other neurons, these neurons will be assigned with weights and biases. Normally the assignment of weights is done with the help of many inbuilt functions like activation function etc. Relu sigmoid functions are used to reduce the result to be in the range of 0 to 1, like this many functions are used , the network basically contains a lot of hidden layers. 
 
 
 
-5.  Analyzing the model: 
+### 5.  Analyzing the model: 
 The number of times the model needs to be trained was set to 10 .ie EPOCHS After the training the accuracy that we got is around 99%. 
 
 
 
-6. Testing the model:
+### 6. Testing the model:
 The testing can be done by manual placing of images into the model ie. Specifying the path. This model can be imported further and can be used in other devices. Testing accuracy was around 90%. 
 
 
 
-7.  Stop
+### 7.  Stop
 
 SOFTWARE
 Engineering design tools are usually software applications and supporting services that are majorly used for the creation of infrastructure and plant physical assets in engineering labs. All phases of this engineering work are used for the design, construction, turnover, and initial operations and maintenance of industrial facilities and infrastructure.
@@ -195,14 +195,14 @@ The test case was successful in identifying the specific class of bearing classi
 
 ![image](https://user-images.githubusercontent.com/54441613/209541184-7b16c1ed-2c23-4865-8a54-19c4eae0c722.png)
 
-Figure 6.2 Identification Of Defective Bearing 
+### Figure 6.2 Identification Of Defective Bearing 
 
 In the second test case, an input image was fed to the ML model to analyze and classify. The input image belonged to the classification class ‘OK(Non-Defective)’. The test case was successful in identifying the defective bearing and the appropriate result was displayed as shown the figure below
 
 
 ![image](https://user-images.githubusercontent.com/54441613/209541211-d8660b56-6a6b-46ae-8d32-88655a689933.png)
 
-Figure 6.3 Identification Of Non Defective Bearing 
+### Figure 6.3 Identification Of Non Defective Bearing 
 
 
 
